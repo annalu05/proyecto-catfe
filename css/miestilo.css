@@ -1,0 +1,498 @@
+body{
+    background-color: beige;
+}
+
+.beige{
+    background: #e9d5b7;
+}
+
+.menu_negro{
+    color: #130C0B;
+}
+
+.logo_texto{
+    font-weight: bold;
+}
+
+.margenlogo{
+    margin-right: 10px;
+}
+
+#hero{
+    background-image: url(../img/gatos\ disponibles\ en\ adopcion.png);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+#hero2{
+    background-image: url(../img/hero2.png);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+#hero3{
+    background-image: url(../img/adopciones\ pasadas.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+#hero4{
+    background-image: url(../img/menu.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+#hero5{
+    background-image: url(../img/conoce\ nuestros\ gatos.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+#fondocng{
+    background-image: url(../img/fondo\ juguetes.png);
+    background-size: cover;
+    background-position: center;
+    height: 2500px;
+}
+
+#titulo{
+    text-align: center;
+    font-size: 80px;
+    padding: 20px;
+}
+
+.caja{
+    background-color: #c77d444d;
+    color: white;
+}
+
+#gatos_disponibles{
+    background-image: url(../img/fondo\ juguetes.png);
+    background-size: cover;
+    background-position: center;
+    height: 1200px;
+}
+
+.pma{
+    padding-top: 220px;
+}
+
+.texto{
+    color: #af7364;
+}
+
+#gato_card{
+    background-color: #E9D5B7;
+}
+
+.center{
+    text-align: center;
+    align-items: center;
+}
+
+#footer{
+    background-color:#E29986;
+    color: #5e4238;
+    height: 120px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+}
+
+.margen_izquierda{
+    margin-left: 5px;
+}
+
+.iconos_footer{
+    text-decoration: none !important;
+    color: black !important;
+}
+
+.icono_grande{
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.img-michi{
+    height: 180px;
+    width: auto;
+}
+
+.paddingtop{
+    padding-top: 50px;
+}
+
+.perfil{
+    width: 250px; 
+    height: 250px;
+    border-radius: 50%; 
+    object-fit: cover;
+    align-items: center;
+}
+
+.tp1{
+    color: #dd7c7c;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.tp2{
+    color: #5e4238;
+    text-align: center;
+}
+
+#equipo{
+    background-image: url(../img/fondo\ section\ equipo.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+}
+
+.padding_perfil{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: white;
+    border-radius: 20px; 
+    align-items: center;
+    text-align: center;
+    width: auto;
+}
+
+.pt{
+    padding-top: 30px;
+}
+
+.m{
+    margin-right: 5px;
+}
+
+.mm{
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.margen-arriba-y-abajo-50{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.margen-arriba-y-abajo-60 {
+    padding-top: 60px;
+    padding-bottom: #106eea;
+}
+
+.button {
+    background-color: #e69559;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 6px;
+    text-decoration: none
+}
+
+.section {
+    padding: 20px;
+
+}
+
+.btn-custom {
+    background-color: #d28e5e;
+    color: white;
+    border: none;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-left: 70px;
+    padding-right: 70px;
+    font-size: 18px;
+    border: none;
+}
+
+.p12{
+    margin-bottom: 50cm;
+    font-size: larger;
+    font-weight: 40px;
+    color: rgb(65, 64, 64);
+    padding-right: 5px;
+}
+
+.img1{
+    border: none;
+    max-height: 350px;
+    padding-left: 50px;
+    padding-right: 50px;
+    object-fit: cover;
+}
+
+.margen_lado-20 {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.section {
+    margin-bottom: 40px;
+}
+
+#topbar {
+    background-color: #106eea;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#topbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.margen-10-izquierda {
+    margin-left: 10px;
+}
+
+#menu {
+    padding-top: 10px;
+    padding-bottom: 10px,
+}
+
+#menu a {
+    color: black;
+    text-decoration: none;
+}
+
+.textomediano {
+    font-size: 30px !important;
+    font-weight: none;
+
+}
+
+#titulo {
+    text-align: center;
+    font-size: 80px;
+    padding: 20px;
+}
+
+.caja {
+    background-color: #c77d4465;
+    color: white;
+}
+
+.sombras {
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+#info-extra {
+    padding-top: 30 px;
+    padding-bottom: 60px;
+}
+
+.margen-arriba-30 {
+    padding-top: 30px;
+}
+
+.margen-abajo-30 {
+    padding-bottom: 30px;
+}
+
+.margen-arriba-y-abajo-60 {
+    padding-top: 60px;
+    padding-bottom: #106eea;
+}
+
+.icono-grande {
+    font-size: 50px;
+    color: #106eea;
+}
+
+.margen_lado-20 {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+#aboutus {
+    padding-top: 130px;
+    padding-bottom: 130px;
+    background: color #f5f5f5;
+}
+
+.caja2 {
+    background-color: orange;
+    color: white;
+    padding: 5px;
+    font-weight: lighter;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.btn-adopt {
+    background-color: #e69559;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.buttong {
+    background-color: #e69559;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.section {
+    padding: 20px;
+}
+
+.p {
+    font-size: large;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.button-custom {
+    background-color: #e69559;
+    color: white;
+    font-size: 30px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    padding-right: 50px;
+    padding-left: 50px;
+    border: none;
+    text-decoration: none;
+}
+
+.imgtamano {
+    width: 350px;
+    height: 500px;
+    object-fit: cover;
+}
+
+.textoparrafo {
+    font-size: 24px;
+    text-align: left;
+    color: rgb(77, 77, 77)
+}
+
+.texto3 {
+    font-weight: 450;
+}
+
+#menu {
+    background-image: url(../img/menu_background.jpg);
+    background-color: #342F2E;
+    color: #ffffff;
+}
+
+.titulo_menu {
+    color: #CD8645;
+}
+
+.subtitulos_menu {
+    color: #52928a;
+}
+
+.tr_body {
+    color: whitesmoke;
+
+}
+
+.sniglet-regular {
+    font-family: "Sniglet", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.cherry-bomb-one-regular {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.bebida_img {
+    width: auto;
+    height: 318px;
+}
+
+.snack_img {
+    width: auto;
+    height: 223px;
+}
+
+.cafe_img {
+    width: auto;
+    height: 318px;
+}
+
+.postres_img {
+    width: auto;
+    height: 214px;
+}
+
+.paw_icon {
+    font-size: 60px !important;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.mapimg{
+    height: 300px;
+    width: auto;
+    padding: 20px;
+}
+
+.mappad{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.tm{
+    padding-top: 40px;
+}
+
+.tamano_imagen{
+    height: 300px;
+    width: auto;
+}
+
+.pduenos{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.adopciones {
+  display: flex;
+  flex-wrap: wrap;           
+  justify-content: center;   
+  gap: 20px;                 
+  margin-bottom: 40px;       
+}
+
+.card {
+  text-align: center;        
+  width: 300px;              
+  min-height: 200px;         
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  display: flex;             
+  flex-direction: column;
+  justify-content: center;
+}
+
+.medio{
+    background-color: darksalmon;
+}
+
+
+
+
+
+
